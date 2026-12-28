@@ -53,3 +53,7 @@ This project is free and open source. If you find it useful, optional donations 
 - **Polygon PoS:** POL and compatible assets on Polygon
 
 Always verify the network and token before sending. Ethereum and Polygon are different networks; sending on the wrong network may result in loss of funds. Donations are voluntary and do not provide special access or support guarantees.
+
+## Automated checks
+
+GitHub Actions checks the skill metadata, required documentation files, and relative README links on relevant pushes and pull requests.
