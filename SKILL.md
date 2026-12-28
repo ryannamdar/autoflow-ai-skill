@@ -1,5 +1,5 @@
 ---
-name: AutoFlow AI
+name: autoflow-ai-skill
 description: Design, implement, and improve reliable AI agents, app integrations, and business workflow automations. Use when planning automations, connecting APIs, orchestrating agents, or troubleshooting workflows.
 ---
 
